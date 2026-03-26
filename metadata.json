@@ -1,0 +1,5 @@
+{
+  "name": "12",
+  "description": "A cultural application for Alevism and Bektashism, featuring the 12 Imams, spiritual music, and access to cultural sites.",
+  "requestFramePermissions": ["geolocation"]
+}
